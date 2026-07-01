@@ -53,9 +53,9 @@ Dual master's student at **AGH University of Science and Technology** — M.Eng.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&hide=jupyter%20notebook" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=transparent&hide_border=true&hide=jupyter%20notebook" />
-  <img alt="Top Languages" src="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&hide=jupyter%20notebook" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&hide=jupyter%20notebook,html,css" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=transparent&hide_border=true&hide=jupyter%20notebook,html,css" />
+  <img alt="Top Languages" src="https://github-readme-stats-sable-gamma-22.vercel.app/api/top-langs/?username=kamilbarann&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&hide=jupyter%20notebook,html,css" />
 </picture>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <picture>
